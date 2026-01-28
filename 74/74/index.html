@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>学習管理アプリ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>学習管理アプリ</h1>
+
+    <!-- 手動入力 -->
+    <div class="input-area">
+      <input type="text" id="subject" placeholder="学習内容（例：数学）">
+      <input type="number" id="time" placeholder="学習時間（分）">
+      <button id="addBtn">追加</button>
+    </div>
+
+    <!-- タイマー -->
+    <div class="timer-area">
+      <select id="timerSubject">
+        <option value="" disabled selected>科目を選択</option>
+        <option value="国語">国語</option>
+        <option value="数学">数学</option>
+        <option value="理科">理科</option>
+        <option value="社会">社会</option>
+        <option value="情報">情報</option>
+        <option value="歴史">歴史</option>
+        <option value="英語">英語</option>
+      </select>
+      <span id="timerDisplay">00:00</span>
+      <button id="startTimer">開始</button>
+      <button id="stopTimer" disabled>停止・記録</button>
+    </div>
+
+    <!-- 一覧表示 -->
+    <ul id="studyList"></ul>
+
+    <!-- 合計時間 -->
+    <div class="total" id="totalTime">合計学習時間：0 分</div>
+
+    <!-- グラフページへ -->
+    <div style="text-align:center; margin-top:20px;">
+      <button onclick="location.href='chart.html'">グラフを見る</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
